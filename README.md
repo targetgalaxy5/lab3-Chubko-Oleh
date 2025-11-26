@@ -1,4 +1,4 @@
-# Scheme #3 — Variant 16 (Ready-to-use)
+# Scheme #3 — Variant 16 
 
 This repository contains a ready project for **Scheme №3, Variant 16**.
 It includes a simple hardcoded multithreaded simulation that prints actions in order
