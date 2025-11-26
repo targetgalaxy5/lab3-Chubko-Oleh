@@ -22,20 +22,3 @@ or on Linux:
 ```
 ./prog > results.txt
 ```
-
-## GitHub upload (fast steps)
-1. Create a new empty repo on GitHub (e.g. `project-scheme3`).
-2. In the project root run:
-```bash
-git init
-git add .
-git commit -m "Initial commit (Scheme 3, Variant 16)"
-git remote add origin https://github.com/USERNAME/project-scheme3.git
-git branch -M main
-git push -u origin main
-```
-Replace `USERNAME` with your GitHub username.
-
-## Notes
-- The code is intentionally *hardcoded* for the variant. The main thread does not execute actions,
-  only worker threads do. The program prints "Обчислення розпочато." at the start and "Обчислення завершено." at the end.
