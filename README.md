@@ -1,10 +1,5 @@
 # Scheme #3 — Variant 16 
 
-This repository contains a ready project for **Scheme №3, Variant 16**.
-It includes a simple hardcoded multithreaded simulation that prints actions in order
-according to the assignment. Everything is prepared so you can upload to GitHub
-or build locally.
-
 ## Files
 - `CMakeLists.txt` — build file
 - `src/main.cpp` — C++20 source (uses `jthread`, `latch`, `osyncstream`)
